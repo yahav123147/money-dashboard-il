@@ -114,7 +114,7 @@ export default function Setup({ status, onDone }) {
           {field('Client Secret', inp({ type: 'password', value: financy.clientSecret, onChange: (e) => setFinancy({ ...financy, clientSecret: e.target.value }) }))}
           {field('User ID', inp({ value: financy.userId, onChange: (e) => setFinancy({ ...financy, userId: e.target.value }) }))}
         </div>
-        <p className="su-hint">נרשמים ב-Financy, מחברים את חשבונות הבנק דרך תקן הבנקאות הפתוחה, ומקבלים את שלושת המפתחות.</p>
+        <p className="su-hint">נרשמים ב-<a href="https://financy.open-finance.ai/?ref=fin_01m9ht0qvvj5d2pwxhyqyq68ep" target="_blank" rel="noopener noreferrer">Financy</a>, מחברים את חשבונות הבנק דרך תקן הבנקאות הפתוחה, ומקבלים את שלושת המפתחות.</p>
 
         <h3 className="su-h">3 · סליקה בקארדקום <span className="su-opt">לא חובה</span></h3>
         <label className="su-check">
